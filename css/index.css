@@ -1,0 +1,31 @@
+.carousel-item img {
+  width: 100%;          /* siempre al ancho completo */
+  height: 500px;        /* elegí la altura que quieras */
+  object-fit: cover;    /* mantiene proporción y recorta */
+}
+h2{
+font-size: 40px;
+font-family: "Roboto", sans-serif;
+color: #274DF5;
+text-align: center;
+padding: 15px;
+}
+.card-img-top {
+  height: 250px;         /* todas las imágenes mismo alto */
+  object-fit: cover;     /* recorta sin deformar */
+}
+
+.card {
+  height: 100%;          /* se asegura de ocupar mismo alto en la fila */
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.card-body {
+  flex-grow: 1; 
+}     
+.card {
+  margin: 10px;
+  
+}

@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    
+}
+
+.navbar-brand {
+font-size: 26px;
+font-weight: bold;
+}
+
+.navbar-nav {
+ display: flex;
+ padding: 10px 120px;
+ border-radius: 5px;
+}
+
+.navbar-nav .nav-link {
+ align-items: center;
+ justify-content: space-evenly;
+ color: #ffffff !important;   
+  
+  font-size: 16px;
+  letter-spacing: 2px;        
+  text-transform: uppercase;  
+  padding: 10px;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+.navbar-nav .nav-link:hover {
+  color: #F7F7E9!important;   
+  background-color: #0088cc;   
+  border-radius: 5px;
+}
+
+.btn-buscar {
+  background-color: #2791F5; 
+  color: #ffffff;           
+  border: none;
+  padding: 8px 20px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-buscar:hover {
+  background-color: #0088cc;
+}
+
+
+
+.footer-basic .social ul {
+  list-style: none;     /* elimina viñetas */
+  padding: 0;
+  margin: 40px;
+  display: flex;        /* los pone en fila */
+  gap: 15px;            /* espacio entre iconos */
+  justify-content: center; /* centrado horizontal */
+}
+
+.footer-basic .social li {
+  display: inline-block;
+}
+
+.footer-basic .social a {
+  text-decoration: none; /* quita subrayado */
+}
+
+.list-inline {
+  text-align: center; /* centra el UL */
+
+}
+
+.list-inline-item {
+  
+  margin: 0 15px; /* espacio horizontal entre ítems */
+}
+p{
+display: flex;
+justify-content: center;
+}
